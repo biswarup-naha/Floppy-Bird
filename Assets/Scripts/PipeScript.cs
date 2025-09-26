@@ -3,7 +3,7 @@ using UnityEngine;
 public class PipeScript : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public float moveSpeed = 10;
+    private float moveSpeed = 40;
     private float deadZone = -205;
     void Start()
     {

@@ -6,10 +6,10 @@ public class PipeSpawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public GameObject pipe;
-    public float spawnRate = 4.5f;
+    private float spawnRate = 2f;
     private float timer = 0;
 
-    private float heightOffset = 20 ;
+    private float heightOffset = 25;
     void Start()
     {
         SpawnPipes();
